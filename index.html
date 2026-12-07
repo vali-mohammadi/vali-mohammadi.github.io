@@ -1,21 +1,81 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Selected engineering work by Vali Ollah Mohammadi, a software engineer and technical co-founder in Istanbul."><title>Vali Ollah Mohammadi · Software engineer</title><link rel="stylesheet" href="style.css"></head>
-<body><main><header><p class="location">Software engineer · Istanbul</p>
-<h1>Vali Ollah Mohammadi</h1>
-<p class="intro">I write full-stack software for teams whose work has to survive dropped connections, partial failures and conflicting edits. At <a href="https://axtiq.com/">Axtiq</a>, I work directly with customers and build the services and interfaces they use.</p>
-<nav aria-label="Profile links"><a href="#experience">Experience</a><a href="https://github.com/vali-mohammadi">GitHub</a><a href="https://www.linkedin.com/in/vali-mohammadi/">LinkedIn</a><a href="mailto:kave@axtiq.com">Email</a></nav></header>
-<section aria-labelledby="work"><h2 id="work">Selected work</h2>
-<article><img src="addobees.jpg" alt="AddoBees project artwork"><div><h3>AddoBees</h3><p>I built the audit application for UK clinics where connectivity drops during inspections. Single-device checkout rejects competing writes. An ordered local outbox syncs fieldwork on reconnect. I built CQC location-history ingestion and scoped auditor access to active assignments.</p><p>Auditors approve the transcript, then the AI-drafted finding. My evidence gate checks quotes against confirmed speech, with evaluation fixtures for invented facts, lost negation, wrong questions and changed quantities. I shipped the application to the client, who is now marketing it.</p><a href="https://axtiq.com/work/addobees">Audit workflow ↗</a></div></article>
-<article class="text-project"><div><h3>Nonprofit grant platform</h3><p>The founder needed to edit Base44 workflows after customer interviews, but long grant imports timed out. I kept those workflows editable and built queued AWS Lambda workers backed by PostgreSQL. Idempotent retries prevent duplicate processing, and each failed message is reported individually. My rules send missing evidence to human review and distinguish it from failed eligibility. The platform is in development.</p></div></article>
-<article><img src="hai-booca.jpg" alt="Hai Booca project artwork"><div><h3>Hai Booca</h3><p>The child-speech models we wanted to test were still awaiting release, and children’s audio had to stay local. I ran the competition winners’ shared Qwen3-ASR-1.7B engine on Apple Silicon with MPS bf16 and CPU fallback. I evaluated read speech from seven children against reference transcripts, with no cloud upload. The delivered feasibility prototype can swap weights in one line.</p><a href="https://github.com/vali-mohammadi/smol-talk-poc">Speech prototype ↗</a></div></article>
-<article><div class="clip" aria-hidden="true"><span>the<br><i>good</i> part.</span></div><div><h3>The Good Part</h3><p>Editors needed to find usable stories in nearly 200 multi-hour interviews. I built a resumable Python and PostgreSQL pipeline and a Next.js editor. Separate tables keep generated candidates from overwriting editorial changes on reruns. My MCP server rejects stale edits with optimistic version checks. The team shipped clips that drew millions of views.</p></div></article>
-<article class="text-project"><div><h3>kave-skills</h3><p>I built a shell redaction gate for client handoffs, a Lua filter that preserves Latin text order in Persian PDFs, and a graph runner that checks each agent’s PASS/FAIL result before advancing.</p><a href="https://github.com/vali-mohammadi/kave-skills">Source code ↗</a></div></article>
-</section>
-<section id="experience"><h2>Experience</h2><dl>
-<dt>Axtiq <small>Oct 2025–present</small></dt><dd>Technical co-founder and software engineer. I build the offline, speech and ingestion systems described above.</dd>
-<dt>RankWit <small>Jul 2025–Jan 2026</small></dt><dd>Owned early frontend development across the customer dashboard, automation workflows and product site.</dd>
-<dt>Independent software engineer <small>Full-time 2023–2025 · Jun 2017–present</small></dt><dd>Shipped full-stack web and mobile products for founders in North America and Europe. Built reusable React and React Native UI kits and contributed Persian and right-to-left localization to PatternFly.</dd>
-<dt>DivNotes <small>Apr 2021–Jun 2023</small></dt><dd>Built React and TypeScript interfaces for a browser-based ad builder where creative teams compose layered text and graphics and adapt layouts across screen sizes.</dd>
-<dt>Minerium <small>Oct 2020–Feb 2022</small></dt><dd>Built mining dashboard views and a miner revenue calculator. Contributed to the rewrite and migration of the underlying web platform.</dd>
-<dt>Earlier software engineering <small>2017–2020</small></dt><dd>Implemented product features with teams at several early-stage companies.</dd>
-</dl></section></main></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vali Ollah Mohammadi (Kave)</title>
+  <meta name="description" content="Vali Ollah Mohammadi (Kave). Bringing practical AI into real businesses and messy human workflows. Based in Istanbul.">
+  <meta name="color-scheme" content="light">
+  <meta property="og:title" content="Vali Ollah Mohammadi (Kave)">
+  <meta property="og:description" content="Bringing practical AI into real businesses and messy human workflows.">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://vali-mohammadi.github.io/">
+  <meta property="og:image" content="https://vali-mohammadi.github.io/images/vali.jpg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card-wrap">
+    <header class="profile">
+      <img class="avatar" src="images/vali.jpg" alt="Vali Ollah Mohammadi" width="84" height="84">
+      <div class="identity">
+        <h1>Vali Ollah Mohammadi</h1>
+        <p class="tagline">Istanbul · Most people call me Kave</p>
+      </div>
+    </header>
+
+    <section class="bio" aria-label="About">
+      <p>
+        I love walking into a business, asking "wait, why are you still doing this by hand?", and staying until AI and a bit of software actually fix it.
+      </p>
+      <p>
+        Personality-wise, I'm half curious tinkerer (poking every new model and tool at 2 a.m. just to see what happens) and half that guy who ends up talking to everyone in the room until they admit what's really broken.
+      </p>
+      <p>
+        These days I co-run two studios and help teams put AI to work on real, everyday problems. If you're building something ambitious, weird, or slightly stuck, come say hi.
+      </p>
+    </section>
+
+    <nav class="links" aria-label="Links">
+      <a class="link-row" href="https://axtiq.com/" target="_blank" rel="noopener">
+        <span class="link-main">
+          <span class="link-title">Axtiq</span>
+          <span class="link-sub">AI &amp; product studio</span>
+        </span>
+        <span class="link-handle">axtiq.com <span class="arrow" aria-hidden="true">↗</span></span>
+      </a>
+
+      <a class="link-row" href="https://purpleberry.studio/" target="_blank" rel="noopener">
+        <span class="link-main">
+          <span class="link-title">Purple Berry Studio</span>
+          <span class="link-sub">Podcast &amp; media production</span>
+        </span>
+        <span class="link-handle">purpleberry.studio <span class="arrow" aria-hidden="true">↗</span></span>
+      </a>
+
+      <a class="link-row" href="https://github.com/vali-mohammadi" target="_blank" rel="noopener">
+        <span class="link-main">
+          <span class="link-title">GitHub</span>
+          <span class="link-sub">Experiments &amp; speech AI prototypes</span>
+        </span>
+        <span class="link-handle">vali-mohammadi <span class="arrow" aria-hidden="true">↗</span></span>
+      </a>
+
+      <a class="link-row" href="https://www.linkedin.com/in/vali-mohammadi/" target="_blank" rel="noopener">
+        <span class="link-main">
+          <span class="link-title">LinkedIn</span>
+          <span class="link-sub">Background &amp; messages</span>
+        </span>
+        <span class="link-handle">in/vali-mohammadi <span class="arrow" aria-hidden="true">↗</span></span>
+      </a>
+
+      <a class="link-row" href="mailto:kave@axtiq.com">
+        <span class="link-main">
+          <span class="link-title">Email</span>
+          <span class="link-sub">Direct inbox</span>
+        </span>
+        <span class="link-handle">kave@axtiq.com</span>
+      </a>
+    </nav>
+  </main>
+</body>
+</html>
