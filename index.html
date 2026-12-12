@@ -1,113 +1,393 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Vali Ollah Mohammadi (Kave)</title>
-  <meta name="description" content="Vali Ollah Mohammadi (Kave). Technical co-founder and engineer at Axtiq. I build AI-native products and put them to work inside real businesses. Based in Istanbul.">
-  <meta name="color-scheme" content="light">
-  <meta property="og:title" content="Vali Ollah Mohammadi (Kave)">
-  <meta property="og:description" content="Technical co-founder and engineer at Axtiq. Applied AI.">
-  <meta property="og:type" content="profile">
-  <meta property="og:url" content="https://vali-mohammadi.github.io/">
-  <meta property="og:image" content="https://vali-mohammadi.github.io/images/vali.jpg">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vali Ollah Mohammadi (Kave)</title>
+<meta name="description" content="Vali Ollah Mohammadi (Kave). Technical co-founder and engineer at Axtiq. I build AI-native products and put them to work inside real businesses. Based in Istanbul.">
+<meta name="color-scheme" content="light dark">
+<meta property="og:title" content="Vali Ollah Mohammadi (Kave)">
+<meta property="og:description" content="Technical co-founder and engineer at Axtiq. Applied AI.">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://vali-mohammadi.github.io/">
+<meta property="og:image" content="https://vali-mohammadi.github.io/images/vali.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@100..900&family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+<style>
+:root{--u:min(calc(100vw / 1440),1.333px);--paper:#dadada;--ink:#111;--text:#f4f4f4;--grey:#6f6f6f}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#000;color:var(--text);font-family:"Inter Tight",system-ui,sans-serif;font-weight:500;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wide{font-family:Archivo,sans-serif;font-stretch:118%;font-variation-settings:"wdth" 118}
+.arr{display:inline-block;margin-left:calc(var(--u)*6)}
+
+/* ---------- hero ---------- */
+.hero{position:relative;height:calc(var(--u)*938);background:var(--paper);color:var(--ink);overflow:hidden;font-size:calc(var(--u)*14)}
+.hero-in{position:relative;width:calc(var(--u)*1440);height:100%;margin:0 auto}
+.abs{position:absolute}
+.photo{left:calc(var(--u)*530);top:calc(var(--u)*150);width:calc(var(--u)*580);height:calc(var(--u)*580);will-change:transform}
+.photo img{width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(1) contrast(1.04);mix-blend-mode:multiply;
+  -webkit-mask-image:radial-gradient(ellipse 50% 52% at 50% 46%,#000 48%,transparent 98%);mask-image:radial-gradient(ellipse 50% 52% at 50% 46%,#000 48%,transparent 98%)}
+.nav{left:calc(var(--u)*57);top:calc(var(--u)*61);height:calc(var(--u)*48);background:#fff;border-radius:99px;display:flex;align-items:center;padding:calc(var(--u)*4);z-index:5}
+.nav a{position:relative;z-index:1;padding:0 calc(var(--u)*19);height:100%;display:flex;align-items:center;font-size:calc(var(--u)*14);transition:color .3s}
+.nav a.on{color:#fff}
+.nav .pill{position:absolute;top:calc(var(--u)*4);bottom:calc(var(--u)*4);left:0;width:0;background:#111;border-radius:99px;transition:left .4s cubic-bezier(.2,.8,.2,1),width .4s cubic-bezier(.2,.8,.2,1)}
+.date{left:calc(var(--u)*1010);top:calc(var(--u)*70);width:calc(var(--u)*205);text-align:right;font-size:calc(var(--u)*13);line-height:1.25}
+.date span{opacity:.55}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:#111;color:#fff;border-radius:99px;height:calc(var(--u)*46);padding:0 calc(var(--u)*24);font-size:calc(var(--u)*14);transition:transform .25s,background .25s}
+.btn:hover{transform:translateY(-1px);background:#000}
+.top-btn{left:calc(var(--u)*1237);top:calc(var(--u)*63);width:calc(var(--u)*144)}
+.title{left:calc(var(--u)*57);top:calc(var(--u)*246);font-family:Archivo,sans-serif;font-stretch:104%;font-variation-settings:"wdth" 104;font-weight:640;font-size:calc(var(--u)*90);line-height:.86;letter-spacing:-.06em;z-index:2}
+.title .ln{display:block;overflow:hidden;padding:.04em .06em .02em 0}
+.title .ln i{display:block;font-style:normal}
+.aka{left:calc(var(--u)*292);top:calc(var(--u)*258);font-size:calc(var(--u)*15);z-index:2}
+.about-tag{left:calc(var(--u)*57);top:calc(var(--u)*458);font-size:calc(var(--u)*13);letter-spacing:.02em}
+.about-tag b{font-size:.7em;margin-right:calc(var(--u)*8);vertical-align:.15em}
+.about{left:calc(var(--u)*57);top:calc(var(--u)*492);width:calc(var(--u)*300);line-height:1.4}
+.cta{left:calc(var(--u)*57);top:calc(var(--u)*584)}
+.frame{left:calc(var(--u)*57);top:calc(var(--u)*693);width:calc(var(--u)*341);height:calc(var(--u)*208);background:#cdcdcd;border-radius:calc(var(--u)*10);padding:calc(var(--u)*6);display:grid;grid-template-columns:1fr 1fr;gap:calc(var(--u)*6)}
+.card{border-radius:calc(var(--u)*7);padding:calc(var(--u)*12);position:relative;overflow:hidden;color:#f4f4f4;display:flex;flex-direction:column}
+.c-dark{background:#151515}
+.big{font-size:calc(var(--u)*30);font-weight:500;letter-spacing:-.03em;line-height:1}
+.small{font-size:calc(var(--u)*10.5);opacity:.7;margin-top:calc(var(--u)*4);line-height:1.3}
+.marks{display:grid;grid-template-columns:1fr 1fr;gap:calc(var(--u)*4) calc(var(--u)*6);margin-top:calc(var(--u)*10);font-size:calc(var(--u)*9.5);opacity:.85}
+.marks span::before{content:"";display:inline-block;width:calc(var(--u)*5);height:calc(var(--u)*5);border:1px solid #fff;margin-right:calc(var(--u)*5);border-radius:1px}
+.marks span:nth-child(2n)::before{border-radius:50%}
+.marks span:nth-child(3n)::before{transform:rotate(45deg)}
+.wbar{margin-top:auto;background:#fff;color:#111;border-radius:calc(var(--u)*5);height:calc(var(--u)*24);display:flex;align-items:center;justify-content:space-between;padding:0 calc(var(--u)*9);font-size:calc(var(--u)*10.5)}
+.c-grad{background:radial-gradient(120% 90% at 20% 10%,#4a4a4a 0%,#1b1b1b 55%,#0a0a0a 100%)}
+.c-grad .feed{font-size:calc(var(--u)*9.5);opacity:.75;padding-bottom:calc(var(--u)*7);border-bottom:1px solid rgba(255,255,255,.28)}
+.c-grad .bot{margin-top:auto;text-align:right}
+.glass{background:rgba(255,255,255,.42);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.55)}
+.loc{left:calc(var(--u)*1216);top:calc(var(--u)*258);height:calc(var(--u)*42);border-radius:99px;display:flex;align-items:center;gap:calc(var(--u)*9);padding:0 calc(var(--u)*16) 0 calc(var(--u)*6)}
+.disc{width:calc(var(--u)*30);height:calc(var(--u)*30);border-radius:50%;background:#111;color:#fff;display:grid;place-items:center;font-size:calc(var(--u)*13)}
+.role{right:calc(var(--u)*59);top:calc(var(--u)*442);text-align:right;font-size:calc(var(--u)*17);line-height:1.25}
+.role b{font-size:.5em;vertical-align:.3em;margin-right:calc(var(--u)*6)}
+.latest{left:calc(var(--u)*1137);top:calc(var(--u)*560);width:calc(var(--u)*244)}
+.latest .hd{display:flex;justify-content:space-between;font-size:calc(var(--u)*12.5);margin-bottom:calc(var(--u)*8)}
+.latest .hd span{opacity:.55}
+.latest h3{font-size:calc(var(--u)*22);font-weight:500;letter-spacing:-.02em;margin-bottom:calc(var(--u)*10)}
+.shot{display:block;position:relative;height:calc(var(--u)*196);border-radius:calc(var(--u)*8);overflow:hidden;background:#101010}
+.shot svg{width:100%;height:100%;display:block;transform:scale(1.02);transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.shot:hover svg{transform:scale(1.1)}
+.shot .go{position:absolute;right:calc(var(--u)*10);top:calc(var(--u)*10);width:calc(var(--u)*34);height:calc(var(--u)*34);border-radius:50%;display:grid;place-items:center;color:#111;transition:transform .4s}
+.shot:hover .go{transform:rotate(45deg)}
+.shot .line{position:absolute;left:calc(var(--u)*12);right:calc(var(--u)*12);bottom:calc(var(--u)*12);height:2px;background:rgba(255,255,255,.35)}
+.shot .line i{display:block;height:100%;width:62%;background:#fff;transform-origin:left}
+.plate{left:calc(var(--u)*638);top:calc(var(--u)*640);width:calc(var(--u)*364);height:calc(var(--u)*73);border-radius:calc(var(--u)*10);background:rgba(17,17,17,.78);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);color:#fff;display:flex;align-items:center;gap:calc(var(--u)*14);padding:0 calc(var(--u)*22);z-index:3}
+.plate svg{width:calc(var(--u)*30);height:calc(var(--u)*30)}
+.plate .wide{font-size:calc(var(--u)*25);font-weight:600;letter-spacing:.02em}
+.plate em{margin-left:auto;font-style:normal;font-size:calc(var(--u)*12);opacity:.6}
+.stack{left:calc(var(--u)*530);top:calc(var(--u)*858);width:calc(var(--u)*580);display:flex;justify-content:space-between;font-size:calc(var(--u)*17);font-weight:600;opacity:.42;letter-spacing:-.01em}
+
+/* ---------- bar + statement ---------- */
+.bar{height:calc(var(--u)*111);border-bottom:1px solid rgba(255,255,255,.14);display:flex;align-items:center;justify-content:space-between;padding:0 calc(var(--u)*57);font-size:calc(var(--u)*14);font-weight:500;letter-spacing:.04em}
+.bar .g{color:var(--grey)}
+.bar .mid{display:flex;align-items:center;gap:calc(var(--u)*12)}
+.bar .mid i{width:calc(var(--u)*30);height:calc(var(--u)*30);border-radius:50%;background:#fff;color:#000;display:grid;place-items:center;font-style:normal}
+.say{padding:calc(var(--u)*170) 0 calc(var(--u)*230);text-align:center}
+.say p.st{width:calc(var(--u)*830);margin:0 auto;font-size:calc(var(--u)*52);line-height:1.33;letter-spacing:-.028em;font-weight:500}
+.say p.st span{color:var(--grey)}
+.say p.sub{margin-top:calc(var(--u)*150);font-size:calc(var(--u)*23);line-height:1.4}
+.say p.sub em{font-style:normal;color:var(--grey)}
+
+/* ---------- numbers panel ---------- */
+.panel{width:calc(var(--u)*1302);margin:0 auto;border:1px solid rgba(255,255,255,.28);border-radius:calc(var(--u)*14);padding:calc(var(--u)*50);display:flex;justify-content:space-between;gap:calc(var(--u)*24);position:relative}
+.panel .left{position:relative;width:calc(var(--u)*380)}
+.panel h2{font-size:calc(var(--u)*55);font-weight:500;line-height:1.08;letter-spacing:-.035em}
+.panel .left p{margin-top:calc(var(--u)*26);font-size:calc(var(--u)*14.5);line-height:1.5;color:#b9b9b9;width:calc(var(--u)*320)}
+.tile{position:absolute;width:calc(var(--u)*88);height:calc(var(--u)*88);border-radius:calc(var(--u)*12);background:rgba(255,255,255,.12);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.22);display:grid;place-items:center;font-size:calc(var(--u)*40);line-height:1}
+.t1{left:calc(var(--u)*300);top:calc(var(--u)*-22)}
+.t2{left:calc(var(--u)*218);top:calc(var(--u)*152);font-size:calc(var(--u)*22);letter-spacing:.15em}
+.cards{display:flex;gap:calc(var(--u)*12)}
+.pc{height:calc(var(--u)*326);border-radius:calc(var(--u)*8);padding:calc(var(--u)*22);display:flex;flex-direction:column;transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.pc:hover{transform:translateY(calc(var(--u)*-6))}
+.pc .tag{font-size:calc(var(--u)*12.5);opacity:.7;display:flex;justify-content:space-between}
+.pc .num{margin-top:auto;font-size:calc(var(--u)*43);letter-spacing:-.035em;line-height:1}
+.pc .cap{margin-top:calc(var(--u)*8);font-size:calc(var(--u)*13.5);line-height:1.35;opacity:.75}
+.pc1{width:calc(var(--u)*293);background:#d6d6d6;color:#111}
+.pc2{width:calc(var(--u)*298);background:#262626}
+.pc3{width:calc(var(--u)*200);background:linear-gradient(160deg,#5c636b 0%,#2c3035 55%,#15171a 100%)}
+.dots{display:grid;grid-template-columns:repeat(4,calc(var(--u)*48));gap:calc(var(--u)*10);margin-top:calc(var(--u)*22)}
+.dots i{height:calc(var(--u)*48);border-radius:50%;background:#111;color:#d6d6d6;display:grid;place-items:center;font-style:normal;font-size:calc(var(--u)*15)}
+.dots i.x{background:transparent;border:1px solid rgba(17,17,17,.45);color:#111}
+.badge{margin-top:calc(var(--u)*22);width:calc(var(--u)*104);height:calc(var(--u)*104)}
+
+/* ---------- work list ---------- */
+.work{width:calc(var(--u)*1302);margin:0 auto;padding:calc(var(--u)*150) 0 calc(var(--u)*60)}
+.work .hd{display:flex;justify-content:space-between;align-items:baseline;font-size:calc(var(--u)*14);letter-spacing:.04em;margin-bottom:calc(var(--u)*26)}
+.work .hd .g{color:var(--grey)}
+.row{display:grid;grid-template-columns:calc(var(--u)*90) calc(var(--u)*360) 1fr calc(var(--u)*120);align-items:center;padding:calc(var(--u)*30) 0;border-top:1px solid rgba(255,255,255,.14);transition:padding .4s cubic-bezier(.2,.8,.2,1),background .4s}
+.row:last-child{border-bottom:1px solid rgba(255,255,255,.14)}
+.row:hover{padding-left:calc(var(--u)*18);padding-right:calc(var(--u)*18);background:rgba(255,255,255,.04)}
+.row .n{color:var(--grey);font-size:calc(var(--u)*14)}
+.row .nm{font-family:Archivo,sans-serif;font-stretch:104%;font-variation-settings:"wdth" 104;font-weight:600;font-size:calc(var(--u)*34);letter-spacing:-.04em}
+.row .ds{font-size:calc(var(--u)*17);color:#b9b9b9;line-height:1.35}
+.row .gh{text-align:right;font-size:calc(var(--u)*14)}
+.row:hover .gh .arr{transform:rotate(45deg)}
+.gh .arr{transition:transform .4s}
+.foot{width:calc(var(--u)*1302);margin:0 auto;padding:calc(var(--u)*70) 0 calc(var(--u)*150);display:flex;justify-content:space-between;align-items:flex-end}
+.foot h2{font-family:Archivo,sans-serif;font-stretch:104%;font-variation-settings:"wdth" 104;font-weight:640;font-size:calc(var(--u)*90);line-height:.86;letter-spacing:-.06em}
+.foot p{margin-top:calc(var(--u)*22);font-size:calc(var(--u)*14.5);color:#b9b9b9}
+.foot .links{display:flex;gap:calc(var(--u)*10)}
+.btn.w{background:#fff;color:#111}
+.btn.w:hover{background:#fff}
+.btn.o{background:transparent;border:1px solid rgba(255,255,255,.28)}
+
+/* ---------- phone ---------- */
+@media (max-width:760px){
+  :root{--u:calc(100vw / 390)}
+  .hero{height:auto;padding-bottom:calc(var(--u)*28)}
+  .hero-in{width:100%;display:flex;flex-direction:column;padding:calc(var(--u)*20) calc(var(--u)*20) 0}
+  .abs{position:static}
+  .nav{position:relative;left:0;top:0;align-self:flex-start;height:calc(var(--u)*42);order:0}
+  .nav a{padding:0 calc(var(--u)*13);font-size:calc(var(--u)*13)}
+  .date{display:none}
+  .top-btn{position:absolute;right:calc(var(--u)*20);top:calc(var(--u)*21);left:auto;width:calc(var(--u)*40);height:calc(var(--u)*40);padding:0}
+  .top-btn .t{display:none}.top-btn .arr{margin:0}
+  .title{order:1;margin-top:calc(var(--u)*44);font-size:calc(var(--u)*50)}
+  .aka{order:2;margin-top:calc(var(--u)*10)}
+  .about-tag{order:3;margin-top:calc(var(--u)*30)}
+  .about{order:4;margin-top:calc(var(--u)*10);width:auto;font-size:calc(var(--u)*15)}
+  .cta{order:5;margin-top:calc(var(--u)*18);align-self:flex-start}
+  .photo{order:6;width:100%;height:calc(var(--u)*350);margin-top:calc(var(--u)*10)}
+  .plate{order:7;width:100%;height:calc(var(--u)*60);margin-top:calc(var(--u)*-6)}
+  .plate .wide{font-size:calc(var(--u)*20)}
+  .stack{order:8;width:100%;margin-top:calc(var(--u)*18);font-size:calc(var(--u)*14)}
+  .loc{order:9;align-self:flex-start;margin-top:calc(var(--u)*26)}
+  .role{order:10;text-align:left;margin-top:calc(var(--u)*18)}
+  .frame{order:11;width:100%;height:calc(var(--u)*214);margin-top:calc(var(--u)*22)}
+  .latest{order:12;width:100%;margin-top:calc(var(--u)*26)}
+  .bar{height:calc(var(--u)*70);padding:0 calc(var(--u)*20);font-size:calc(var(--u)*10.5)}
+  .bar>.g{display:none}
+  .dots{margin-bottom:calc(var(--u)*26)}.badge{margin-bottom:calc(var(--u)*20)}
+  .bar .mid i{width:calc(var(--u)*22);height:calc(var(--u)*22)}
+  .say{padding:calc(var(--u)*80) calc(var(--u)*20) calc(var(--u)*100)}
+  .say p.st{width:auto;font-size:calc(var(--u)*28)}
+  .say p.sub{margin-top:calc(var(--u)*60);font-size:calc(var(--u)*17)}
+  .say br{display:none}
+  .panel,.work,.foot{width:calc(100% - var(--u)*40)}
+  .panel{flex-direction:column;padding:calc(var(--u)*24)}
+  .panel .left,.panel .left p{width:auto}
+  .panel h2{font-size:calc(var(--u)*40)}
+  .tile{width:calc(var(--u)*60);height:calc(var(--u)*60);font-size:calc(var(--u)*28)}
+  .t1{left:auto;right:0;top:calc(var(--u)*-8)}.t2{display:none}
+  .cards{flex-direction:column}
+  .pc{width:100%;height:auto;min-height:calc(var(--u)*220)}
+  .work{padding-top:calc(var(--u)*80)}
+  .row{grid-template-columns:calc(var(--u)*36) 1fr auto;row-gap:calc(var(--u)*6);padding:calc(var(--u)*20) 0}
+  .row .nm{font-size:calc(var(--u)*26)}
+  .row .ds{grid-column:2 / 4;grid-row:2;font-size:calc(var(--u)*14.5)}
+  .row .gh{grid-column:3;grid-row:1}.row .gh .t{display:none}
+  .row:hover{padding-left:0;padding-right:0;background:none}
+  .foot{flex-direction:column;align-items:flex-start;gap:calc(var(--u)*30);padding:calc(var(--u)*50) 0 calc(var(--u)*70)}
+  .foot h2{font-size:calc(var(--u)*56)}
+  .foot .links{flex-wrap:wrap}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
-  <main class="card-wrap">
-    <header class="profile">
-      <img class="avatar" src="images/vali.jpg" alt="Vali Ollah Mohammadi" width="84" height="84">
-      <div class="identity">
-        <h1>Vali Ollah Mohammadi</h1>
-        <p class="tagline">Istanbul · Most people call me Kave</p>
-      </div>
-    </header>
 
-    <section class="bio" aria-label="About">
-      <p>
-        I build AI-native products and put them to work inside real businesses. I use models where they are strong and build checks where they are not.
-      </p>
-      <p>
-        I am the technical co-founder and engineer at Axtiq, where I work directly with customers from the first conversation to production. Before that, nine years shipping software with founders in the UK, North America and Europe.
-      </p>
-      <p>
-        Most of my work is private client work. The links below are the parts I can share.
-      </p>
-    </section>
+<header class="hero" id="home">
+  <div class="hero-in">
+    <div class="abs photo" data-in="photo"><img src="images/vali-460.jpg" alt="Vali Ollah Mohammadi" width="460" height="460"></div>
 
-    <nav class="links" aria-label="Links">
-      <a class="link-row" href="https://github.com/vali-mohammadi/storyfinder" target="_blank" rel="noopener">
-        <span class="link-main">
-          <span class="link-title">storyfinder</span>
-          <span class="link-sub">Chapter finder for long transcripts, with a real evaluation</span>
-        </span>
-        <span class="link-handle">GitHub <span class="arrow" aria-hidden="true">↗</span></span>
-      </a>
-
-      <a class="link-row" href="https://github.com/vali-mohammadi/signoff" target="_blank" rel="noopener">
-        <span class="link-main">
-          <span class="link-title">signoff</span>
-          <span class="link-sub">MCP server where agents draft and a person signs off</span>
-        </span>
-        <span class="link-handle">GitHub <span class="arrow" aria-hidden="true">↗</span></span>
-      </a>
-
-      <a class="link-row" href="https://github.com/vali-mohammadi/quotecheck" target="_blank" rel="noopener">
-        <span class="link-main">
-          <span class="link-title">quotecheck</span>
-          <span class="link-sub">Checks AI-written statements against the source</span>
-        </span>
-        <span class="link-handle">GitHub <span class="arrow" aria-hidden="true">↗</span></span>
-      </a>
-
-      <a class="link-row" href="https://github.com/vali-mohammadi/askdocs" target="_blank" rel="noopener">
-        <span class="link-main">
-          <span class="link-title">askdocs</span>
-          <span class="link-sub">Answers from documents, and says so when the answer is not there</span>
-        </span>
-        <span class="link-handle">GitHub <span class="arrow" aria-hidden="true">↗</span></span>
-      </a>
-
-      <a class="link-row" href="https://github.com/vali-mohammadi/smol-talk-poc" target="_blank" rel="noopener">
-        <span class="link-main">
-          <span class="link-title">smol-talk</span>
-          <span class="link-sub">Children's speech recognition that runs on a laptop</span>
-        </span>
-        <span class="link-handle">GitHub <span class="arrow" aria-hidden="true">↗</span></span>
-      </a>
-
-      <a class="link-row" href="https://github.com/vali-mohammadi/nextnote" target="_blank" rel="noopener">
-        <span class="link-main">
-          <span class="link-title">nextnote</span>
-          <span class="link-sub">Agency website on Next.js and Payload CMS</span>
-        </span>
-        <span class="link-handle">GitHub <span class="arrow" aria-hidden="true">↗</span></span>
-      </a>
-
-      <a class="link-row" href="https://github.com/vali-mohammadi" target="_blank" rel="noopener">
-        <span class="link-main">
-          <span class="link-title">GitHub</span>
-          <span class="link-sub">Everything else that is public</span>
-        </span>
-        <span class="link-handle">vali-mohammadi <span class="arrow" aria-hidden="true">↗</span></span>
-      </a>
-
-      <a class="link-row" href="https://www.linkedin.com/in/vali-mohammadi/" target="_blank" rel="noopener">
-        <span class="link-main">
-          <span class="link-title">LinkedIn</span>
-          <span class="link-sub">Background and messages</span>
-        </span>
-        <span class="link-handle">in/vali-mohammadi <span class="arrow" aria-hidden="true">↗</span></span>
-      </a>
-
-      <a class="link-row" href="https://axtiq.com/" target="_blank" rel="noopener">
-        <span class="link-main">
-          <span class="link-title">Axtiq</span>
-          <span class="link-sub">Where I work</span>
-        </span>
-        <span class="link-handle">axtiq.com <span class="arrow" aria-hidden="true">↗</span></span>
-      </a>
+    <nav class="abs nav" data-in="nav" aria-label="Sections">
+      <span class="pill" aria-hidden="true"></span>
+      <a class="on" href="#home">Home</a>
+      <a href="#numbers">Numbers</a>
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
     </nav>
-  </main>
+    <div class="abs date" data-in id="date"></div>
+    <a class="abs btn top-btn" data-in href="https://github.com/vali-mohammadi" target="_blank" rel="noopener"><span class="t">GitHub</span><span class="arr">↗</span></a>
+
+    <h1 class="abs title" aria-label="Vali Mohammadi"><span class="ln"><i>VALI</i></span><span class="ln"><i>MOHAMMADI</i></span></h1>
+    <div class="abs aka" data-in>(Kave)</div>
+
+    <div class="abs about-tag" data-in><b>●</b>(ABOUT)</div>
+    <p class="abs about" data-in>I build AI products and put them to work inside real businesses. Based in Istanbul.</p>
+    <a class="abs btn cta" data-in href="#work">See the work<span class="arr">↓</span></a>
+
+    <div class="abs frame" data-in>
+      <div class="card c-dark">
+        <div class="big"><span data-count="6">6</span></div>
+        <div class="small">Public projects</div>
+        <div class="marks"><span>signoff</span><span>quotecheck</span><span>askdocs</span><span>storyfinder</span><span>smol-talk</span><span>nextnote</span></div>
+        <a class="wbar" href="https://github.com/vali-mohammadi?tab=repositories" target="_blank" rel="noopener">All repositories <span>↗</span></a>
+      </div>
+      <div class="card c-grad">
+        <div class="feed">Product engineering</div>
+        <div class="bot">
+          <div class="big"><span data-count="9">9</span> yrs</div>
+          <div class="small">Shipping software with founders in the UK, North America and Europe</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="abs loc glass" data-in><span class="disc">✓</span>Istanbul</div>
+    <div class="abs role" data-in>Technical co-founder<br><b>●</b>and engineer at Axtiq</div>
+
+    <div class="abs latest" data-in>
+      <div class="hd">Latest <span>[2026]</span></div>
+      <h3>quotecheck</h3>
+      <a class="shot" href="https://github.com/vali-mohammadi/quotecheck" target="_blank" rel="noopener" aria-label="quotecheck on GitHub">
+        <svg viewBox="0 0 244 196" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a3a3a"/><stop offset="1" stop-color="#0c0c0c"/></linearGradient></defs>
+          <rect width="244" height="196" fill="url(#g)"/>
+          <g fill="#8a8a8a"><rect x="18" y="58" width="150" height="7" rx="3.5"/><rect x="18" y="76" width="188" height="7" rx="3.5"/><rect x="18" y="112" width="128" height="7" rx="3.5"/><rect x="18" y="130" width="170" height="7" rx="3.5"/></g>
+          <rect x="18" y="94" width="172" height="7" rx="3.5" fill="#fff"/>
+          <path d="M202 90 l14 7.5 -14 7.5z" fill="#fff"/>
+          <text x="18" y="36" fill="#bdbdbd" font-family="Inter Tight,sans-serif" font-size="10">Is each sentence in the source?</text>
+        </svg>
+        <span class="go glass">↗</span>
+        <span class="line"><i id="prog"></i></span>
+      </a>
+    </div>
+
+    <div class="abs plate" data-in>
+      <svg viewBox="0 0 30 30" aria-hidden="true"><path d="M2 26 15 4v22z" fill="#fff"/><path d="M17 26V10l11 16z" fill="#8f8f8f"/></svg>
+      <span class="wide">APPLIED AI</span><em>2026</em>
+    </div>
+    <div class="abs stack" data-in><span>Agents</span><span>Evals</span><span>Retrieval</span><span>MCP</span></div>
+  </div>
+</header>
+
+<div class="bar wide">
+  <div>ISTANBUL <span class="g">TR</span></div>
+  <a class="mid" href="#numbers">SCROLL DOWN <i>↓</i></a>
+  <div class="g">PUBLIC WORK BELOW</div>
+</div>
+
+<section class="say">
+  <p class="st" id="st">I build AI-native products and put them to work inside real businesses. I use models where they are strong and build checks where they are not.</p>
+  <p class="sub">Most of my work is private client work.<br><em>The projects below are the parts I can share.</em></p>
+</section>
+
+<section class="panel" id="numbers">
+  <div class="left">
+    <h2>Public work<br>with numbers<br>you can<br>check</h2>
+    <p>Each project has a README with the method, the results and the limits. The code and the test data are in the repository.</p>
+    <span class="tile t1" aria-hidden="true">✳</span>
+    <span class="tile t2" aria-hidden="true">••••</span>
+  </div>
+  <div class="cards">
+    <a class="pc pc1" href="https://github.com/vali-mohammadi/signoff" target="_blank" rel="noopener">
+      <div class="tag"><span>signoff</span><span>↗</span></div>
+      <div class="dots" aria-hidden="true"><i>✓</i><i>✓</i><i>✓</i><i class="x">×</i><i>✓</i><i class="x">×</i><i>✓</i><i>✓</i></div>
+      <div class="num"><span data-count="4002" data-sep="1">4,002</span></div>
+      <div class="cap">tool calls from agents under load, 0 rule violations</div>
+    </a>
+    <a class="pc pc2" href="https://github.com/vali-mohammadi/askdocs" target="_blank" rel="noopener">
+      <div class="tag"><span>askdocs</span><span>↗</span></div>
+      <svg class="badge" viewBox="0 0 104 104" aria-hidden="true"><circle cx="52" cy="52" r="50" fill="none" stroke="rgba(255,255,255,.3)"/><circle cx="52" cy="52" r="38" fill="none" stroke="#fff" stroke-width="6" stroke-dasharray="36 203" transform="rotate(-90 52 52)"/><circle cx="52" cy="52" r="38" fill="none" stroke="rgba(255,255,255,.14)" stroke-width="6"/><text x="52" y="56" text-anchor="middle" fill="#fff" font-family="Inter Tight,sans-serif" font-size="11">300 questions</text></svg>
+      <div class="num"><span data-count="99">99</span> → <span data-count="15">15</span>%</div>
+      <div class="cap">wrong answers, once it may say the answer is not in the documents</div>
+    </a>
+    <a class="pc pc3" href="https://github.com/vali-mohammadi/smol-talk-poc" target="_blank" rel="noopener">
+      <div class="tag"><span>smol-talk</span><span>↗</span></div>
+      <div class="num"><span data-count="15.3" data-dec="1">15.3</span>%</div>
+      <div class="cap">word error rate on 192 clips of children's speech</div>
+    </a>
+  </div>
+</section>
+
+<section class="work" id="work">
+  <div class="hd wide"><span>WORK</span><span class="g">06 PROJECTS</span></div>
+  <a class="row" href="https://github.com/vali-mohammadi/signoff" target="_blank" rel="noopener"><span class="n">01</span><span class="nm">signoff</span><span class="ds">MCP server where agents draft and a person signs off</span><span class="gh"><span class="t">GitHub</span><span class="arr">↗</span></span></a>
+  <a class="row" href="https://github.com/vali-mohammadi/quotecheck" target="_blank" rel="noopener"><span class="n">02</span><span class="nm">quotecheck</span><span class="ds">Checks AI-written statements against the source</span><span class="gh"><span class="t">GitHub</span><span class="arr">↗</span></span></a>
+  <a class="row" href="https://github.com/vali-mohammadi/askdocs" target="_blank" rel="noopener"><span class="n">03</span><span class="nm">askdocs</span><span class="ds">Answers from documents, and says so when the answer is not there</span><span class="gh"><span class="t">GitHub</span><span class="arr">↗</span></span></a>
+  <a class="row" href="https://github.com/vali-mohammadi/storyfinder" target="_blank" rel="noopener"><span class="n">04</span><span class="nm">storyfinder</span><span class="ds">Chapter finder for long transcripts, with a real evaluation</span><span class="gh"><span class="t">GitHub</span><span class="arr">↗</span></span></a>
+  <a class="row" href="https://github.com/vali-mohammadi/smol-talk-poc" target="_blank" rel="noopener"><span class="n">05</span><span class="nm">smol-talk</span><span class="ds">Children's speech recognition that runs on a laptop</span><span class="gh"><span class="t">GitHub</span><span class="arr">↗</span></span></a>
+  <a class="row" href="https://github.com/vali-mohammadi/nextnote" target="_blank" rel="noopener"><span class="n">06</span><span class="nm">nextnote</span><span class="ds">Agency website on Next.js and Payload CMS</span><span class="gh"><span class="t">GitHub</span><span class="arr">↗</span></span></a>
+</section>
+
+<footer class="foot" id="contact">
+  <div>
+    <h2>SAY<br>HELLO</h2>
+    <p>Vali Ollah Mohammadi (Kave) · Istanbul</p>
+  </div>
+  <div class="links">
+    <a class="btn w" href="https://www.linkedin.com/in/vali-mohammadi/" target="_blank" rel="noopener">LinkedIn<span class="arr">↗</span></a>
+    <a class="btn o" href="https://github.com/vali-mohammadi" target="_blank" rel="noopener">GitHub<span class="arr">↗</span></a>
+    <a class="btn o" href="https://axtiq.com/" target="_blank" rel="noopener">Axtiq<span class="arr">↗</span></a>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var $ = function(s, r){ return Array.prototype.slice.call((r||document).querySelectorAll(s)); };
+
+  // date, Istanbul time
+  try {
+    var now = new Date(), o = {timeZone:'Europe/Istanbul'};
+    var day = now.toLocaleDateString('en-GB', Object.assign({weekday:'long'}, o));
+    var time = now.toLocaleTimeString('en-GB', Object.assign({hour:'2-digit', minute:'2-digit'}, o)).replace(':','.');
+    var date = now.toLocaleDateString('en-GB', Object.assign({day:'numeric', month:'long', year:'numeric'}, o));
+    document.getElementById('date').innerHTML = day + ' <span>/</span> ' + time + ' <span>Istanbul</span><br>' + date;
+  } catch(e){}
+
+  // nav pill
+  var nav = document.querySelector('.nav'), pill = nav.querySelector('.pill'), links = $('a', nav), active = links[0];
+  function place(a){ pill.style.left = a.offsetLeft + 'px'; pill.style.width = a.offsetWidth + 'px'; links.forEach(function(l){ l.classList.toggle('on', l === a); }); }
+  links.forEach(function(a){ a.addEventListener('mouseenter', function(){ place(a); }); a.addEventListener('click', function(){ active = a; }); });
+  nav.addEventListener('mouseleave', function(){ place(active); });
+  function fit(){ place(active); }
+  fit(); addEventListener('resize', fit); if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+
+  // counters
+  function count(el, dur){
+    var to = parseFloat(el.dataset.count), dec = +(el.dataset.dec||0), sep = el.dataset.sep;
+    function fmt(v){ var s = v.toFixed(dec); return sep ? s.replace(/\B(?=(\d{3})+(?!\d))/g, ',') : s; }
+    if (reduce) { el.textContent = fmt(to); return; }
+    var t0 = performance.now();
+    (function tick(t){ var p = Math.min(1, (t - t0)/dur), e = 1 - Math.pow(1 - p, 3); el.textContent = fmt(to*e); if (p < 1) requestAnimationFrame(tick); })(t0);
+  }
+
+  // statement words
+  var st = document.getElementById('st'), words = st.textContent.trim().split(/\s+/);
+  st.innerHTML = words.map(function(w){ return '<span>' + w + '</span>'; }).join(' ');
+  var spans = $('span', st);
+  function mix(p){ var a = 111 + (244-111)*p | 0; return 'rgb('+a+','+a+','+a+')'; }
+  function fill(){
+    var r = st.getBoundingClientRect(), vh = innerHeight;
+    var p = (vh*0.85 - r.top) / (r.height + vh*0.45);
+    p = Math.max(0, Math.min(1, p)) * (spans.length + 3);
+    spans.forEach(function(s, i){ s.style.color = mix(Math.max(0, Math.min(1, (p - i)/3))); });
+  }
+
+  var photo = document.querySelector('.photo'), wide = matchMedia('(min-width:761px)');
+  function onScroll(){ if (!reduce) { fill(); if (wide.matches) photo.style.transform = 'translateY(' + (scrollY*0.12) + 'px)'; } }
+  if (reduce) spans.forEach(function(s){ s.style.color = '#f4f4f4'; });
+  else { addEventListener('scroll', onScroll, {passive:true}); addEventListener('resize', onScroll); fill(); }
+
+  // load animation
+  if (!reduce && document.body.animate && !document.hidden) {
+    setTimeout(function(){ if (document.getAnimations) document.getAnimations().forEach(function(x){ if (x.playState !== 'finished') { try { x.finish(); } catch(e){} } }); }, 3200);
+    var ease = 'cubic-bezier(.2,.8,.2,1)';
+    $('.title .ln i').forEach(function(el, i){ el.animate([{transform:'translateY(105%)'},{transform:'none'}], {duration:1000, delay:120 + i*110, easing:ease, fill:'backwards'}); });
+    photo.firstElementChild.animate([{opacity:0, transform:'translateY(40px)', filter:'grayscale(1) blur(14px)'},{opacity:1, transform:'none', filter:'grayscale(1) contrast(1.04) blur(0)'}], {duration:1300, delay:100, easing:ease, fill:'backwards'});
+    nav.animate([{opacity:0, transform:'translateY(-18px)'},{opacity:1, transform:'none'}], {duration:700, delay:200, easing:ease, fill:'backwards'});
+    $('[data-in=""]').forEach(function(el, i){ el.animate([{opacity:0, transform:'translateY(14px)'},{opacity:1, transform:'none'}], {duration:700, delay:350 + i*55, easing:ease, fill:'backwards'}); });
+    document.getElementById('prog').animate([{transform:'scaleX(0)'},{transform:'none'}], {duration:1400, delay:900, easing:ease, fill:'backwards'});
+  }
+  $('.hero [data-count]').forEach(function(el){ count(el, 1400); });
+
+  // panel enter
+  var panel = document.getElementById('numbers');
+  function enter(){
+    $('[data-count]', panel).forEach(function(el){ count(el, 1500); });
+    if (!reduce && panel.animate) $('.dots i', panel).forEach(function(d, i){ d.animate([{transform:'scale(.4)', opacity:0},{transform:'none', opacity:1}], {duration:500, delay:i*70, easing:'cubic-bezier(.2,1.4,.4,1)', fill:'backwards'}); });
+  }
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting) { enter(); io.disconnect(); } }); }, {threshold:.3});
+    io.observe(panel);
+  }
+})();
+</script>
 </body>
 </html>
