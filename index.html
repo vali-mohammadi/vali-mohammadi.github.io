@@ -132,6 +132,27 @@ a{color:inherit;text-decoration:none}
 .step .ev a{color:#f4f4f4;border-bottom:1px solid rgba(255,255,255,.3);transition:border-color .3s}
 .step .ev a:hover{border-color:#fff}
 
+/* ---------- experience ---------- */
+.xp{width:calc(var(--u)*1302);margin:0 auto;padding-top:calc(var(--u)*150)}
+.xp .hd{display:flex;justify-content:space-between;align-items:baseline;font-size:calc(var(--u)*14);letter-spacing:.04em;margin-bottom:calc(var(--u)*26)}
+.xp .hd .g{color:var(--grey)}
+.job{position:relative;display:grid;grid-template-columns:calc(var(--u)*210) calc(var(--u)*400) 1fr;gap:calc(var(--u)*30);padding:calc(var(--u)*32) 0;border-top:1px solid rgba(255,255,255,.14);opacity:0;translate:0 calc(var(--u)*18);transition:opacity .7s,translate .7s cubic-bezier(.2,.8,.2,1)}
+.job:last-child{border-bottom:1px solid rgba(255,255,255,.14)}
+.job.in{opacity:1;translate:0 0}
+.job::before{content:"";position:absolute;left:0;top:-1px;height:1px;width:100%;background:#f4f4f4;transform:scaleX(0);transform-origin:left;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.job.in::before{transform:none}
+.job .yr{font-size:calc(var(--u)*14);color:var(--grey);padding-top:calc(var(--u)*7);font-variant-numeric:tabular-nums}
+.job .yr b{display:inline-block;margin-left:calc(var(--u)*10);font-weight:500;font-size:calc(var(--u)*11);letter-spacing:.06em;color:#111;background:#f4f4f4;border-radius:99px;padding:calc(var(--u)*3) calc(var(--u)*9)}
+.job h3{font-family:Archivo,sans-serif;font-stretch:104%;font-variation-settings:"wdth" 104;font-weight:600;font-size:calc(var(--u)*28);letter-spacing:-.04em;line-height:1.1}
+.job .co{margin-top:calc(var(--u)*8);font-size:calc(var(--u)*15);color:#b9b9b9}
+.job p{font-size:calc(var(--u)*17);line-height:1.45;color:#b9b9b9}
+.job ul{list-style:none;margin-top:calc(var(--u)*16);display:grid;gap:calc(var(--u)*9)}
+.job li{position:relative;padding-left:calc(var(--u)*20);font-size:calc(var(--u)*15);line-height:1.45;color:#f4f4f4}
+.job li::before{content:"";position:absolute;left:0;top:.62em;width:calc(var(--u)*9);height:1px;background:var(--grey)}
+.job.sm{padding:calc(var(--u)*22) 0}
+.job.sm h3{font-size:calc(var(--u)*20)}
+.job.sm p{font-size:calc(var(--u)*15)}
+
 /* ---------- work list ---------- */
 .work{width:calc(var(--u)*1302);margin:0 auto;padding:calc(var(--u)*150) 0 calc(var(--u)*60)}
 .work .hd{display:flex;justify-content:space-between;align-items:baseline;font-size:calc(var(--u)*14);letter-spacing:.04em;margin-bottom:calc(var(--u)*26)}
@@ -176,7 +197,11 @@ a{color:inherit;text-decoration:none}
   .say p.st{width:auto;font-size:calc(var(--u)*28)}
   .say p.sub{margin-top:calc(var(--u)*60);font-size:calc(var(--u)*17)}
   .say br{display:none}
-  .panel,.work,.foot,.res,.how{width:calc(100% - var(--u)*40)}
+  .panel,.work,.foot,.res,.how,.xp{width:calc(100% - var(--u)*40)}
+  .xp{padding-top:calc(var(--u)*80)}
+  .job{grid-template-columns:1fr;gap:calc(var(--u)*12);padding:calc(var(--u)*24) 0}
+  .job h3{font-size:calc(var(--u)*24)}
+  .job p{font-size:calc(var(--u)*15)}
   .res-hd{flex-direction:column;align-items:flex-start;gap:calc(var(--u)*18)}
   .res-hd h2,.how h2{font-size:calc(var(--u)*36)}
   .res-hd p,.how .sticky p{width:auto}
@@ -349,6 +374,33 @@ a{color:inherit;text-decoration:none}
   </div>
 </section>
 
+<section class="xp" id="experience">
+  <div class="hd wide"><span>EXPERIENCE</span><span class="g">SINCE 2017</span></div>
+
+  <div class="job"><div class="yr">2025 to now<b>NOW</b></div>
+    <div><h3>Technical Co-founder and Engineer</h3><div class="co">Axtiq · London and Istanbul</div></div>
+    <div><p>A product studio. I lead the engineering and work directly with each customer, from the first conversation to production.</p>
+      <ul>
+        <li>Voice reporting for healthcare audits: an AI-drafted finding is approved only after it is checked against the auditor's own words</li>
+        <li>A test set for the AI drafts that covers invented facts, lost negation and changed quantities</li>
+        <li>An offline-first field app that keeps working when the signal drops and syncs in order on reconnect</li>
+      </ul></div></div>
+
+  <div class="job"><div class="yr">2026 to now<b>NOW</b></div>
+    <div><h3>Co-founder</h3><div class="co">Purple Berry Studio</div></div>
+    <div><p>A media studio that runs on AI tools I built. My co-founder leads production. I build the technology behind it.</p>
+      <ul>
+        <li>An AI editorial pipeline that finds the strongest stories in long interviews and prepares the cuts for human editors: about 200 interviews processed</li>
+        <li>Automatic checks on every output, and the editors' keep, change and discard decisions go back into the prompts and rules</li>
+        <li>A shared workspace where AI agents and editors work on the same material, with permissions, approvals and version checks</li>
+      </ul></div></div>
+
+  <div class="job sm"><div class="yr">2025 to 2026</div><div><h3>Frontend Developer</h3><div class="co">RankWit AI · Italy, remote</div></div><div><p>Owned the early frontend of an AI search visibility platform.</p></div></div>
+  <div class="job sm"><div class="yr">2017 to 2025</div><div><h3>Independent Software Engineer</h3><div class="co">Freelance</div></div><div><p>Worked directly with founders in North America and Europe: scoped the product with them and shipped it end to end.</p></div></div>
+  <div class="job sm"><div class="yr">2021 to 2023</div><div><h3>Frontend Developer</h3><div class="co">DivNotes · Toronto, remote</div></div><div><p>Built the React and TypeScript interface of a browser-based ad builder.</p></div></div>
+  <div class="job sm"><div class="yr">2020 to 2022</div><div><h3>Frontend Developer</h3><div class="co">Minerium · Nevada</div></div><div><p>Built mining dashboards and a revenue calculator, and helped migrate the web platform behind them.</p></div></div>
+</section>
+
 <section class="work" id="work">
   <div class="hd wide"><span>WORK</span><span class="g">06 PROJECTS</span></div>
   <a class="row" href="https://github.com/vali-mohammadi/signoff" target="_blank" rel="noopener"><span class="n">01</span><span class="nm">signoff</span><span class="ds">MCP server where agents draft and a person signs off</span><span class="gh"><span class="t">GitHub</span><span class="arr">↗</span></span></a>
@@ -419,7 +471,7 @@ a{color:inherit;text-decoration:none}
   }
 
   // cards and steps: reveal, bars and counters when they enter
-  var items = $('.rc, .step');
+  var items = $('.rc, .step, .job');
   function show(el){ el.classList.add('in'); $('[data-count]', el).forEach(function(c){ count(c, 1400); }); }
   if (reduce || !('IntersectionObserver' in window)) items.forEach(function(el){ el.classList.add('in'); });
   else {
